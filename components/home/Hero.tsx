@@ -60,6 +60,7 @@ export function Hero() {
             alt="Entrenadores personales"
             fill
             priority
+            sizes="(min-width: 1024px) 52vw, 100vw"
             className="object-contain object-center"
           />
 
